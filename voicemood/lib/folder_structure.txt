@@ -1,0 +1,33 @@
+lib/
+├── core/                       # App-wide configurations and utilities
+│   ├── theme/                  # Dark mode, shiny gradients, and mood palettes
+│   │   ├── app_colors.dart
+│   │   └── app_theme.dart
+│   ├── routing/                # Navigation logic (e.g., GoRouter setup)
+│   ├── constants/              # Asset paths, API endpoints
+│   └── error/                  # Global error handling UI
+│
+├── features/                   # The core functionalities of the app
+│   ├── auth/                   # Biometric/PIN lock screens
+│   │   ├── presentation/       # UI screens and widgets
+│   │   └── providers/          # Riverpod state controllers
+│   │
+│   ├── memory_record/          # The main recording interface
+│   │   ├── presentation/       # Shiny record button, wave animations
+│   │   ├── providers/          # Audio capture state, timer logic
+│   │   └── domain/             # Audio models and local saving logic
+│   │
+│   ├── mood_companion/         # The real-world mood adapter screens
+│   │   ├── presentation/       # Dynamic, colorful response screens
+│   │   ├── providers/          # Recommendation fetching and feedback state
+│   │   └── domain/             # Mood and recommendation models
+│   │
+│   └── timeline/               # Historical memory playback
+│       ├── presentation/       # Chronological list UI
+│       └── providers/          # SQLite data fetching logic
+│
+├── shared/                     # Reusable elements across multiple features
+│   ├── widgets/                # Custom buttons, glassmorphism cards, etc.
+│   └── extensions/             # Dart extensions (e.g., date formatting)
+│
+└── main.dart                   # Entry point and Riverpod ProviderScope
